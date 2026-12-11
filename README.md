@@ -12,5 +12,5 @@ process from requirements to testing.
 - Project reflection covering design, development, and testing
 
 - ## Author
-- Gursharan Singh
-- 
+- Sean Singh
+
